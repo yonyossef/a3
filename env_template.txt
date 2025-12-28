@@ -1,0 +1,27 @@
+# OpenAI Configuration
+OPENAI_API_KEY=your_openai_api_key_here
+OPENAI_MODEL=gpt-4o-mini
+
+# Email Configuration (SendGrid - Recommended for Railway)
+SENDGRID_API_KEY=your_sendgrid_api_key_here
+EMAIL_FROM=your_verified_sender@example.com
+EMAIL_TO=your_email@example.com
+
+# Email Configuration (SMTP - Alternative)
+# EMAIL_USERNAME=your_email@gmail.com
+# EMAIL_PASSWORD=your_app_password
+# SMTP_SERVER=smtp.gmail.com
+# SMTP_PORT=587
+
+# NewsAPI (Optional - helps with fetching recent articles)
+# NEWSAPI_KEY=your_newsapi_key_here
+
+# Google Sheets Configuration (Optional - for custom RSS feed sources and tracking sent articles)
+# GOOGLE_SERVICE_ACCOUNT_FILE=service_account.json
+# SOURCES_SPREADSHEET_ID=your_spreadsheet_id_here
+# SOURCES_SHEET_NAME=Sources
+# SENT_ARTICLES_SHEET_NAME=Sent Articles
+
+# Translation Configuration (Optional)
+# OUTPUT_LANGUAGE=en  # Options: en (English), he (Hebrew). Default: en
+
